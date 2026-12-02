@@ -5,8 +5,47 @@ statistics:
   source: energy_consumption_curve
   daily_energy_kwh: false
 properties:
+- property: Appliance_status
+  sensor:
+    options:
+      # 0 appears briefly while switching from a remote/app program to running.
+      0: idle
+      5: "off"
+      6: idle
+      7: running
+      # Observed after completion while the appliance remained in program phase 11.
+      10: anti_crease
+- property: Current_programphase
+  sensor:
+    options:
+      1: "off"
+      3: drying
+      4: drying
+      # Observed at one minute remaining, completion, and the post-cycle phase.
+      8: cooling
+      9: finished
+      11: anti_crease
+- property: DelayStart_DelayEnd_duration_inminutes
+  sensor:
+    unknown_value: 65535
+- property: DelayStart_DelayEnd_mode
+  sensor:
+    device_class: enum
+    options:
+      0: "off"
+      1: not_active
+      3: delay_end
+- property: DelayStart_DelayEnd_remaining_timein_minutes
+  sensor:
+    unknown_value: 65535
+- property: Delay_duration_inminutes
+  sensor:
+    unknown_value: 65535
+- property: Humidity_sensor
+  optional: true
+  sensor:
+    read_only: true
 - property: Selected_program_ID
-  translation_key: tumble_dryer_td26_program
   unavailable: 255
   select:
     options:
@@ -32,7 +71,6 @@ properties:
     command:
       name: Selected_program_id
 - property: SelectedProgramDryTarget
-  translation_key: tumble_dryer_td26_dry_target
   icon: mdi:water-percent
   unavailable: 0
   select:
@@ -51,10 +89,9 @@ properties:
       2: nature_dry
       7: hygiene
     command:
-      name: Selected_program_mode_status
+      name: Selected_program_mode
       adjust: 1
 - property: SetAntiCrease
-  translation_key: tumble_dryer_td26_anti_crease
   icon: mdi:tshirt-crew-outline
   unavailable: 0
   switch:
@@ -63,7 +100,6 @@ properties:
     command:
       name: SetAntiCrease
 - property: SelectedProgramHalfLoad
-  translation_key: tumble_dryer_td26_half_load
   icon: mdi:scale-balance
   unavailable: 0
   switch:
@@ -72,13 +108,12 @@ properties:
     command:
       name: SelectedProgramHalfLoad
 - property: MuteSound
-  translation_key: tumble_dryer_td26_buzzer_sounds
   icon: mdi:volume-off
   unavailable: 0
   entity_category: config
   switch:
-    "off": 1
-    "on": 2
+    "off": 2
+    "on": 1
     command:
       name: MuteSound
       adjust: 1
@@ -163,8 +198,6 @@ properties:
   disable: true
 - property: Volume_setting
   disable: true
-- property: selected_program_steamfinish
-  disable: true
 - property: Bundling_Humidity
   disable: true
 - property: Bundling_Temperature
@@ -175,11 +208,7 @@ properties:
   disable: true
 - property: Washer_to_Dryer_program_ID
   disable: true
-- property: Drum_illumination
-  disable: true
 - property: Water_level_switch
-  disable: true
-- property: Door_status
   disable: true
 - property: Drum_illumination
   disable: true

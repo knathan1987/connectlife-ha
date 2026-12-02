@@ -2607,8 +2607,10 @@
         "name": "Programm",
         "state": {
           "allergy_care": "Allergiepflege",
+          "anti_allergy": "Anti-Allergie",
           "auto": "Automatisch",
           "baby_care": "Babyprogramm",
+          "baby_clothes": "Babykleidung",
           "bedding": "Bettw\u00e4sche",
           "clean_dry_60": "Sauber & Trocken 60'",
           "cotton": "Baumwolle",
@@ -2617,14 +2619,16 @@
           "down": "Daunen",
           "drum_clean": "Trommelreinigung",
           "duvet": "Bettdecke",
+          "easy_care": "Pflegeleicht",
           "eco": "Eco",
           "eco_40_60": "Eco 40-60",
           "full_load_49": "Volle Beladung 49'",
           "full_load_59": "Volle Beladung 59'",
           "hand_wash": "Handw\u00e4sche",
           "ion_refresh": "Ionen-Auffrischung",
+          "jackets_coats": "Jacken/M\u00e4ntel",
           "jeans": "Jeans",
-          "mix": "Mischgewebe",
+          "mix": "Mischw\u00e4sche",
           "pets": "Haustiere",
           "power_30": "Power 30'",
           "power_39": "Power 39'",
@@ -2633,8 +2637,9 @@
           "quick_30": "Schnell 30'",
           "rack_dry": "Wollkorb",
           "refresh": "Auffrischen",
+          "remote": "Fernsteuerung",
           "rinse_spin": "Sp\u00fclen & Schleudern",
-          "shirts": "Hemdprogramm",
+          "shirts": "Hemden",
           "silk_delicate": "Feinw\u00e4sche",
           "spin": "Schleudern",
           "sportswear": "Sportkleidung",
@@ -2643,6 +2648,7 @@
           "time": "Zeitprogramm",
           "time_dry": "Zeittrocknung",
           "towels": "Handt\u00fccher",
+          "underwear": "Unterw\u00e4sche",
           "wash_and_dry_49": "Waschen und Trocknen 49'",
           "wash_and_dry_60": "Waschen und Trocknen 60'",
           "wool": "Wolle"
@@ -2795,6 +2801,14 @@
           "600_rpm": "600 U/min",
           "700_rpm": "700 U/min",
           "800_rpm": "800 U/min"
+        }
+      },
+      "selectedprogramdrytarget": {
+        "name": "Trocknungsgrad",
+        "state": {
+          "cupboard": "Schranktrocken",
+          "extra_dry": "Extra trocken",
+          "iron": "B\u00fcgeltrocken"
         }
       },
       "setmaxmotorspeed": {
@@ -3099,38 +3113,6 @@
           "stop": "Stopp"
         }
       },
-      "tumble_dryer_td26_dry_target": {
-        "name": "Trocknungsgrad",
-        "state": {
-          "cupboard": "Schranktrocken",
-          "extra_dry": "Extra trocken",
-          "iron": "B\u00fcgeltrocken"
-        }
-      },
-      "tumble_dryer_td26_program": {
-        "name": "Programm",
-        "state": {
-          "anti_allergy": "Anti-Allergie",
-          "baby_clothes": "Babykleidung",
-          "bedding": "Bettw\u00e4sche",
-          "cotton": "Baumwolle",
-          "delicates": "Feinw\u00e4sche",
-          "easy_care": "Pflegeleicht",
-          "eco": "Eco",
-          "jackets_coats": "Jacken / M\u00e4ntel",
-          "jeans": "Jeans",
-          "mix": "Mischw\u00e4sche",
-          "power_49": "Power 49'",
-          "refresh": "Auffrischen",
-          "remote": "Fernsteuerung",
-          "shirts": "Hemden",
-          "sportswear": "Sportkleidung",
-          "time": "Zeitprogramm",
-          "towels": "Handt\u00fccher",
-          "underwear": "Unterw\u00e4sche",
-          "wool": "Wolle"
-        }
-      },
       "units_setting_status": {
         "name": "Einheiten",
         "state": {
@@ -3351,6 +3333,7 @@
       "appliance_status": {
         "name": "Ger\u00e4testatus",
         "state": {
+          "anti_crease": "Knitterschutz",
           "idle": "Leerlauf",
           "running": "L\u00e4uft"
         }
@@ -3682,6 +3665,10 @@
       "current_programphase": {
         "name": "Aktuelle Programmphase",
         "state": {
+          "anti_crease": "Knitterschutz",
+          "cooling": "Abk\u00fchlung",
+          "drying": "Trocknen",
+          "finished": "Beendet",
           "running": "L\u00e4uft"
         }
       },
@@ -3860,6 +3847,13 @@
       },
       "delaystart_delayend_duration_inminutes": {
         "name": "Verz\u00f6gerungsdauer"
+      },
+      "delaystart_delayend_mode": {
+        "name": "Verz\u00f6gerungsmodus",
+        "state": {
+          "delay_end": "Endverz\u00f6gerung",
+          "not_active": "Nicht aktiv"
+        }
       },
       "delaystart_delayend_remaining_time_in_minutes": {
         "name": "Startverz\u00f6gerung Gesamtlaufzeit Verbleibend"
@@ -4979,6 +4973,9 @@
       },
       "humdy_test_switch_state": {
         "name": "Feuchtigkeitstest-Schalterstatus"
+      },
+      "humidity_sensor": {
+        "name": "Feuchtigkeitssensor (Rohwert)"
       },
       "humidity_sensor_failure": {
         "name": "Feuchtigkeitssensor-Fehler"
@@ -8969,6 +8966,9 @@
       "mute": {
         "name": "Stumm"
       },
+      "mutesound": {
+        "name": "Buzzer Sounds"
+      },
       "natural_dry": {
         "name": "Nat\u00fcrliches Trocknen"
       },
@@ -9020,8 +9020,14 @@
       "selected_program_water_pluse_status": {
         "name": "Programmoption Wasser Plus"
       },
+      "selectedprogramhalfload": {
+        "name": "Halbe Ladung"
+      },
       "session_pairing_status": {
         "name": "Sitzungskopplung"
+      },
+      "setanticrease": {
+        "name": "Knitterschutz"
       },
       "sf_mode": {
         "name": "SuperFreeze"
@@ -9127,15 +9133,6 @@
       },
       "time_save_status": {
         "name": "Zeitsparen"
-      },
-      "tumble_dryer_td26_anti_crease": {
-        "name": "Knitterschutz"
-      },
-      "tumble_dryer_td26_buzzer_sounds": {
-        "name": "Buzzer Sounds"
-      },
-      "tumble_dryer_td26_half_load": {
-        "name": "Halbe Ladung"
       },
       "turbidity_sensor_setting_status": {
         "name": "Tr\u00fcbungssensor"

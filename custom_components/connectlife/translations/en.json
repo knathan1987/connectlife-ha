@@ -2610,8 +2610,10 @@
         "name": "Selected program",
         "state": {
           "allergy_care": "Allergy care",
+          "anti_allergy": "Anti allergy",
           "auto": "Auto",
           "baby_care": "Baby care",
+          "baby_clothes": "Baby clothes",
           "bedding": "Bedding",
           "clean_dry_60": "Clean dry 60",
           "cotton": "Cotton",
@@ -2620,12 +2622,14 @@
           "down": "Down",
           "drum_clean": "Drum clean",
           "duvet": "Duvet",
+          "easy_care": "Easy care",
           "eco": "Eco",
           "eco_40_60": "Eco 40-60",
           "full_load_49": "Full load 49",
           "full_load_59": "Full load 59",
           "hand_wash": "Hand wash",
           "ion_refresh": "Ion refresh",
+          "jackets_coats": "Jackets coats",
           "jeans": "Jeans",
           "mix": "Mix",
           "pets": "Pets",
@@ -2636,6 +2640,7 @@
           "quick_30": "Quick 30",
           "rack_dry": "Rack dry",
           "refresh": "Refresh",
+          "remote": "Remote",
           "rinse_spin": "Rinse + spin",
           "shirts": "Shirts",
           "silk_delicate": "Silk/Delicate",
@@ -2646,6 +2651,7 @@
           "time": "Time",
           "time_dry": "Time dry",
           "towels": "Towels",
+          "underwear": "Underwear",
           "wash_and_dry_49": "Wash and dry 49",
           "wash_and_dry_60": "Wash and dry 60",
           "wool": "Wool"
@@ -2798,6 +2804,14 @@
           "600_rpm": "600",
           "700_rpm": "700",
           "800_rpm": "800"
+        }
+      },
+      "selectedprogramdrytarget": {
+        "name": "Drying level",
+        "state": {
+          "cupboard": "Cupboard",
+          "extra_dry": "Extra dry",
+          "iron": "Iron"
         }
       },
       "setmaxmotorspeed": {
@@ -3102,38 +3116,6 @@
           "stop": "Stop"
         }
       },
-      "tumble_dryer_td26_dry_target": {
-        "name": "Drying level",
-        "state": {
-          "cupboard": "Cupboard",
-          "extra_dry": "Extra dry",
-          "iron": "Iron"
-        }
-      },
-      "tumble_dryer_td26_program": {
-        "name": "Selected program",
-        "state": {
-          "anti_allergy": "Anti allergy",
-          "baby_clothes": "Baby clothes",
-          "bedding": "Bedding",
-          "cotton": "Cotton",
-          "delicates": "Delicates",
-          "easy_care": "Easy care",
-          "eco": "Eco",
-          "jackets_coats": "Jackets coats",
-          "jeans": "Jeans",
-          "mix": "Mix",
-          "power_49": "Power 49",
-          "refresh": "Refresh",
-          "remote": "Remote",
-          "shirts": "Shirts",
-          "sportswear": "Sportswear",
-          "time": "Time",
-          "towels": "Towels",
-          "underwear": "Underwear",
-          "wool": "Wool"
-        }
-      },
       "units_setting_status": {
         "name": "Units",
         "state": {
@@ -3354,6 +3336,7 @@
       "appliance_status": {
         "name": "Appliance status",
         "state": {
+          "anti_crease": "Anti crease",
           "idle": "Idle",
           "running": "Running"
         }
@@ -3685,6 +3668,10 @@
       "current_programphase": {
         "name": "Current program phase",
         "state": {
+          "anti_crease": "Anti crease",
+          "cooling": "Cooling",
+          "drying": "Drying",
+          "finished": "Finished",
           "running": "Running"
         }
       },
@@ -3863,6 +3850,13 @@
       },
       "delaystart_delayend_duration_inminutes": {
         "name": "Delay start duration"
+      },
+      "delaystart_delayend_mode": {
+        "name": "Delay mode",
+        "state": {
+          "delay_end": "Delay end",
+          "not_active": "Not active"
+        }
       },
       "delaystart_delayend_remaining_time_in_minutes": {
         "name": "Delay start/end remaining time"
@@ -4982,6 +4976,9 @@
       },
       "humdy_test_switch_state": {
         "name": "Humidity test switch state"
+      },
+      "humidity_sensor": {
+        "name": "Humidity sensor"
       },
       "humidity_sensor_failure": {
         "name": "Humidity sensor failure"
@@ -8972,6 +8969,9 @@
       "mute": {
         "name": "Mute"
       },
+      "mutesound": {
+        "name": "Buzzer sounds"
+      },
       "natural_dry": {
         "name": "Natural dry"
       },
@@ -9023,8 +9023,14 @@
       "selected_program_water_pluse_status": {
         "name": "Water pulse"
       },
+      "selectedprogramhalfload": {
+        "name": "Half load"
+      },
       "session_pairing_status": {
         "name": "Session pairing"
+      },
+      "setanticrease": {
+        "name": "Anti-crease"
       },
       "sf_mode": {
         "name": "Super freeze"
@@ -9130,15 +9136,6 @@
       },
       "time_save_status": {
         "name": "Time save"
-      },
-      "tumble_dryer_td26_anti_crease": {
-        "name": "Anti-crease"
-      },
-      "tumble_dryer_td26_buzzer_sounds": {
-        "name": "Buzzer sounds"
-      },
-      "tumble_dryer_td26_half_load": {
-        "name": "Half load"
       },
       "turbidity_sensor_setting_status": {
         "name": "Turbidity sensor"
