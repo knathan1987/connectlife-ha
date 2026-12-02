@@ -108,7 +108,7 @@ properties:
     command:
       name: SelectedProgramHalfLoad
 - property: MuteSound
-  icon: mdi:volume-off
+  icon: mdi:volume-high
   unavailable: 0
   entity_category: config
   switch:
