@@ -158,6 +158,7 @@ properties:
         adjust: 1
   - property: Child_Lock_status
     unavailable: 0
+    icon: mdi:account-lock
     entity_category: config
     switch:
       "off": 1
