@@ -4077,6 +4077,39 @@
       "dry_time": {
         "name": "Trocknungszeit"
       },
+      "dryer_error_code": {
+        "name": "Fehlercode",
+        "state": {
+          "error_1": "Fehler T\u00fcrschloss (1)",
+          "error_10": "Dampferzeuger: Wasser nachf\u00fcllen (10)",
+          "error_11": "Fehler Feuchtigkeitssensor (11)",
+          "error_12": "Wasserbeh\u00e4lter voll (12)",
+          "error_14": "Fehler Kommunikation zwischen Modulen (14)",
+          "error_15": "Fehler Motor (15)",
+          "error_16": "Fehler IPM-Temperatur (16)",
+          "error_17": "Fehler Motor (17)",
+          "error_18": "Fehler Netzspannung (18)",
+          "error_19": "Fehler Motor (19)",
+          "error_2": "Fehler Kompressor (2)",
+          "error_20": "Fehler Frequenzumrichter (20)",
+          "error_21": "Fehler Frequenzumrichter (21)",
+          "error_22": "Fehler L\u00fcfter (22)",
+          "error_23": "Fehler L\u00fcfter (23)",
+          "error_24": "Fehler L\u00fcfter (24)",
+          "error_25": "Fehler L\u00fcfter (25)",
+          "error_26": "Fehler L\u00fcfter (26)",
+          "error_27": "Fehler Kommunikation zwischen Modulen (27)",
+          "error_28": "Fehler Zusatz-Temperatursensor (28)",
+          "error_3": "Fehler Ablaufpumpe (3)",
+          "error_4": "Fehler Kompressor-Abgassensor (4)",
+          "error_5": "Fehler R\u00fcckluft-Temperatursensor (5)",
+          "error_6": "Fehler Kommunikation zwischen Modulen (6)",
+          "error_7": "Fehler Hauptsteuerung (EEPROM) (7)",
+          "error_8": "Wasserbeh\u00e4lter voll (8)",
+          "error_9": "Dampferzeuger: Wasser nachf\u00fcllen (9)",
+          "none": "Kein Fehler"
+        }
+      },
       "dryfilterremindflag": {
         "name": "Kennzeichen Erinnerung Trocknungsfilter"
       },
@@ -4490,20 +4523,34 @@
       "error_code": {
         "name": "Fehlercode",
         "state": {
+          "detergent_drawer_open": "Waschmittelschublade offen",
           "error_f01": "F01 - Fehler Wasserzulauf",
           "error_f03": "F03 - Fehler Abpumpen",
           "error_f04": "F04 - Fehler Elektronikmodul",
           "error_f05": "F05 - Fehler Elektronikmodul",
           "error_f06": "F06 - Fehler Elektronikmodul",
           "error_f07": "F07 - Fehler Elektronikmodul",
+          "error_f08": "F08 - Fehler Motor",
+          "error_f09": "F09 - Fehler Netzspannung",
+          "error_f10": "F10 - Fehler Motor",
+          "error_f11": "F11 - Fehler Frequenzumrichter",
+          "error_f12": "F12 - Fehler Frequenzumrichter",
           "error_f13": "F13 - Fehler T\u00fcrverriegelung",
           "error_f14": "F14 - Fehler T\u00fcrentriegelung",
           "error_f15": "F15 - Trocknungsst\u00f6rung",
           "error_f16": "F16 - Trocknungsst\u00f6rung",
           "error_f17": "F17 - Trocknungsst\u00f6rung",
           "error_f18": "F18 - Trocknungsst\u00f6rung",
+          "error_f21": "F21 - Fehler Kommunikation zwischen Modulen",
+          "error_f22": "F22 - Fehler Kommunikation zwischen Modulen",
           "error_f23": "F23 - Fehler Elektronikmodul",
           "error_f24": "F24 - Wasserstand-\u00dcberlauf",
+          "fan_fault_180": "L\u00fcfterfehler (180)",
+          "fan_fault_181": "L\u00fcfterfehler (181)",
+          "fan_fault_182": "L\u00fcfterfehler (182)",
+          "fan_fault_183": "L\u00fcfterfehler (183)",
+          "fan_fault_184": "L\u00fcfterfehler (184)",
+          "fan_fault_185": "L\u00fcfterfehler (185)",
           "none": "Kein Fehler",
           "unbalance_alarm": "Unwucht-Alarm"
         }
@@ -8219,7 +8266,7 @@
         "name": "Temperatur 9 Standard-Hauptwaschzeit"
       },
       "temperature_default_defaultmainwashtime": {
-        "name": "Standardtemperatur f\u00fcr Hauptwaschzeit"
+        "name": "Hauptwaschzeit bei Standardtemperatur"
       },
       "temperature_reached_notification_setting": {
         "name": "Einstellung Benachrichtigung bei erreichter Temperatur"
