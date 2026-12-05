@@ -152,6 +152,7 @@ have a feature-specific mapping file.
 | WF3S1114-LVW004            | Washing machine          | 025              | [1wj105246v0w](custom_components/connectlife/mappings/025-1wj105246v0w.yaml)                               |
 | WF3S1114-LVW004-000        | Washing machine          | 025              | [1wj105262v0f](custom_components/connectlife/mappings/025-1wj105262v0f.yaml)                               |
 | WD5S1045BB                 | Washing machine          | 025              | [1wj105410v0f](custom_components/connectlife/mappings/025-1wj105410v0f.yaml)                               |
+| WF5i1014-QVW102            | Washing machine          | 025              | [1wj105483v0f](custom_components/connectlife/mappings/025-1wj105483v0f.yaml)                               |
 |                            | Washing machine          | 025              | [1wj105418v0t](custom_components/connectlife/mappings/025-1wj105418v0t.yaml)                               |
 | WD5I1045BWQ                | Washing machine          | 025              | [1wj105552v0w](custom_components/connectlife/mappings/025-1wj105552v0w.yaml)                               |
 | WF5S1245BB                 | Washing machine          | 025              | [1wj120238v0b](custom_components/connectlife/mappings/025-1wj120238v0b.yaml)                               |
@@ -185,6 +186,7 @@ have a feature-specific mapping file.
 | RS819N4ISU                 | Refrigerator             | 026              | [1b0628z0075j](custom_components/connectlife/mappings/026-1b0628z0075j.yaml)                               |
 | RS818N4TIE1                | Refrigerator             | 026              | [1b0628z0146j](custom_components/connectlife/mappings/026-1b0628z0146j.yaml)                               |
 | Hisense BCD-628WP1BSGF1Z11 | Refrigerator             | 026              | [1b0628z0223j](custom_components/connectlife/mappings/026-1b0628z0223j.yaml)                               |
+| RQ23G4FSEI                 | Refrigerator             | 026              | [1b0640z0207j](custom_components/connectlife/mappings/026-1b0640z0207j.yaml)                               |
 | Hisense BCD-668WP1BWF1R1   | Refrigerator             | 026              | [1b0668z0100j](custom_components/connectlife/mappings/026-1b0668z0100j.yaml)                               |
 | Gorenje NRB620E61X4WFE     | Refrigerator             | 026              | [8b0413z0011j](custom_components/connectlife/mappings/026-8b0413z0011j.yaml)                               |
 | ATAG KSK8178ND             | Refrigerator             | 026              | [bb0287z0001j](custom_components/connectlife/mappings/026-bb0287z0001j.yaml)                               |

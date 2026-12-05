@@ -2210,6 +2210,9 @@
       "charcoal_filter_surplus_time": {
         "name": "Kohlefilter-Zeit"
       },
+      "delay_start_set_time": {
+        "name": "Startverz\u00f6gerung"
+      },
       "delayendtime": {
         "name": "Startverz\u00f6gerung Endzeit"
       },
@@ -2622,6 +2625,7 @@
           "easy_care": "Pflegeleicht",
           "eco": "Eco",
           "eco_40_60": "Eco 40-60",
+          "full_load": "Volle Beladung",
           "full_load_49": "Volle Beladung 49'",
           "full_load_59": "Volle Beladung 59'",
           "hand_wash": "Handw\u00e4sche",
@@ -3829,9 +3833,6 @@
       },
       "delay_start_remaining_time_in_minutes": {
         "name": "Startverz\u00f6gerung Verbleibend"
-      },
-      "delay_start_set_time": {
-        "name": "Startverz\u00f6gerung"
       },
       "delay_time_hour_min": {
         "name": "Startzeitvorwahl Std./Min."

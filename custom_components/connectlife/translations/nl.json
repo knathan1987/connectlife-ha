@@ -2210,6 +2210,9 @@
       "charcoal_filter_surplus_time": {
         "name": "Koolstoffiltertijd"
       },
+      "delay_start_set_time": {
+        "name": "Ingestelde tijd uitgestelde start"
+      },
       "delayendtime": {
         "name": "Eindtijd uitgesteld einde"
       },
@@ -2619,6 +2622,7 @@
           "duvet": "Dekbed",
           "eco": "Eco",
           "eco_40_60": "Eco 40-60",
+          "full_load": "Volle lading",
           "full_load_49": "Volle lading 49'",
           "full_load_59": "Volle lading 59'",
           "hand_wash": "Handwas",
@@ -3809,9 +3813,6 @@
       },
       "delay_start_remaining_time_in_minutes": {
         "name": "Resterende tijd uitgestelde start"
-      },
-      "delay_start_set_time": {
-        "name": "Ingestelde tijd uitgestelde start"
       },
       "delay_time_hour_min": {
         "name": "Uitstel tijd uur min"

@@ -2210,6 +2210,9 @@
       "charcoal_filter_surplus_time": {
         "name": "Vreme trajanja filtera sa ugljem"
       },
+      "delay_start_set_time": {
+        "name": "Pode\u0161eno vreme odlo\u017eenog starta"
+      },
       "delayendtime": {
         "name": "Vreme odlo\u017eenog zavr\u0161etka"
       },
@@ -2622,6 +2625,7 @@
           "duvet": "Jorgan",
           "eco": "Eko",
           "eco_40_60": "Eko 40-60",
+          "full_load": "Puni kapacitet",
           "full_load_49": "Puni kapacitet 49",
           "full_load_59": "Puni kapacitet 59",
           "hand_wash": "Ru\u010dno pranje",
@@ -3812,9 +3816,6 @@
       },
       "delay_start_remaining_time_in_minutes": {
         "name": "Preostalo vreme odlo\u017eenog starta"
-      },
-      "delay_start_set_time": {
-        "name": "Pode\u0161eno vreme odlo\u017eenog starta"
       },
       "delay_time_hour_min": {
         "name": "Odlo\u017eeno vreme \u2013 sat/minut"
